@@ -1,0 +1,20 @@
+# Python virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local environment variables and secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Raw CSVs
+data/raw/*.csv
+
