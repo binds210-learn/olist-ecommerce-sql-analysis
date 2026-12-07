@@ -398,6 +398,7 @@ dependencies = [
     { name = "jupyter" },
     { name = "numpy" },
     { name = "pandas" },
+    { name = "requests" },
 ]
 
 [package.metadata]
@@ -406,6 +407,7 @@ requires-dist = [
     { name = "jupyter", specifier = ">=1.1.1" },
     { name = "numpy", specifier = ">=2.5.5" },
     { name = "pandas", specifier = ">=3.1.2" },
+    { name = "requests", specifier = ">=2.34.2" },
 ]
 
 [[package]]
