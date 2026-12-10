@@ -1,0 +1,6 @@
+region,num_orders,avg_delivery_days,avg_rating,late_delivery_percent
+Nordeste,8975,19.9,3.97,12.5
+Norte,1779,22.5,4.03,8.3
+Centro-Oeste,5594,14.9,4.13,6.4
+Sudeste,65731,10.7,4.18,6.0
+Sul,13745,14.0,4.19,5.8

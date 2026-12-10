@@ -1,0 +1,28 @@
+state_name,region,severe_late_orders
+"Rio de Janeiro",Sudeste,871
+"São Paulo",Sudeste,555
+Bahia,Nordeste,187
+"Minas Gerais",Sudeste,183
+"Rio Grande do Sul",Sul,160
+Ceará,Nordeste,113
+"Santa Catarina",Sul,112
+"Espírito Santo",Sudeste,88
+Pernambuco,Nordeste,86
+Paraná,Sul,72
+Maranhão,Nordeste,63
+Pará,Norte,59
+Goiás,Centro-Oeste,55
+"Distrito Federal",Centro-Oeste,42
+Alagoas,Nordeste,40
+Sergipe,Nordeste,31
+"Mato Grosso",Centro-Oeste,29
+Piauí,Nordeste,28
+"Mato Grosso do Sul",Centro-Oeste,27
+"Rio Grande do Norte",Nordeste,23
+Paraíba,Nordeste,21
+Tocantins,Norte,7
+Roraima,Norte,3
+Rondônia,Norte,2
+Amazonas,Norte,2
+Acre,Norte,2
+Amapá,Norte,1

@@ -1,0 +1,25 @@
+state_name,region,num_orders,avg_delivery_days,avg_rating,late_delivery_percent
+Alagoas,Nordeste,394,24.4,3.84,20.9
+Maranhão,Nordeste,712,21.3,3.84,17.0
+Sergipe,Nordeste,334,21.4,3.91,15.0
+Pará,Norte,933,23.6,3.91,10.7
+Bahia,Nordeste,3229,19.2,3.93,12.0
+Ceará,Nordeste,1273,21.1,3.94,13.7
+"Rio de Janeiro",Sudeste,12211,15.2,3.96,11.9
+Piauí,Nordeste,471,19.4,4.00,13.8
+"Espírito Santo",Sudeste,1969,15.6,4.08,10.4
+Paraíba,Nordeste,512,20.2,4.08,10.1
+Pernambuco,Nordeste,1579,18.3,4.09,9.4
+Goiás,Centro-Oeste,1946,15.5,4.10,6.4
+"Santa Catarina",Sul,3519,14.8,4.13,8.1
+"Distrito Federal",Centro-Oeste,2070,12.9,4.13,5.7
+Tocantins,Norte,273,17.6,4.15,9.9
+"Rio Grande do Norte",Nordeste,471,19.2,4.15,9.1
+"Mato Grosso",Centro-Oeste,879,17.9,4.15,5.8
+"Mato Grosso do Sul",Centro-Oeste,699,15.6,4.17,9.6
+Rondônia,Norte,242,19.3,4.17,2.9
+"Rio Grande do Sul",Sul,5326,15.2,4.19,6.1
+"Minas Gerais",Sudeste,11285,11.9,4.19,4.5
+Amazonas,Norte,144,26.2,4.22,2.8
+Paraná,Sul,4900,11.9,4.24,4.0
+"São Paulo",Sudeste,40266,8.7,4.25,4.4

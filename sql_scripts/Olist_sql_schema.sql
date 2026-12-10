@@ -1,3 +1,6 @@
+CREATE DATABASE IF NOT EXISTS olist; 
+USE olist;
+
 CREATE TABLE IF NOT EXISTS `customers` (
 	`customer_id` CHAR(32) NOT NULL,
 	`customer_unique_id` CHAR(32) NOT NULL,
